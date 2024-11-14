@@ -31,7 +31,7 @@
 
    compile/cmake
    compile/engine
-   compile/tools
+   compile/other
    compile/pymnn
 
 .. toctree::
@@ -64,7 +64,15 @@
 
 .. toctree::
    :maxdepth: 1
-   :caption: 测试工具
+   :caption: 生成式模型
+   :name: transformers
+
+   transformers/diffusion
+   transformers/llm
+
+.. toctree::
+   :maxdepth: 1
+   :caption: 工具集
    :name: tools
 
    tools/convert
@@ -74,6 +82,7 @@
    tools/compress
    tools/visual
    tools/python
+   tools/script
 
 .. toctree::
    :maxdepth: 1
